@@ -3,3 +3,4 @@
 - 2024-04-14: add security notes
 - 2024-04-14: fix nonce handling in mint
 - 2024-04-14: clean up unused imports
+- 2024-04-15: optimize tokenURI loop
