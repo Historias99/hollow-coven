@@ -7,3 +7,4 @@
 - 2024-04-16: optimize tokenURI loop
 - 2024-04-16: add .env.example
 - 2024-05-10: tweak gas limits in config
+- 2024-05-10: add batch mint support
