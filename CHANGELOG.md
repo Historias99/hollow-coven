@@ -10,3 +10,4 @@
 - 2024-05-10: add batch mint support
 - 2024-05-14: add frontend skeleton
 - 2024-05-14: reduce contract size
+- 2024-05-14: add pinata upload helper
