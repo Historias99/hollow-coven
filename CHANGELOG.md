@@ -11,3 +11,4 @@
 - 2024-05-14: add frontend skeleton
 - 2024-05-14: reduce contract size
 - 2024-05-14: add pinata upload helper
+- 2024-05-17: optimize tokenURI loop
